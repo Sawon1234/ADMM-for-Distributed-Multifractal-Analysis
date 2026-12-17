@@ -81,11 +81,6 @@ zeta = theta[0][:, 1]                          # every node holds the same estim
 * Figures and tables are generated only from these JSON files.
 * Part 5 of the notebook compares the generated tables with those included in the main paper.
 
-## After uploading to GitHub
-
-If the repository lives under another account or name, run
-`python set_github_user.py <user> [--repo NAME]` to update the Colab badge, the notebook and the citation file.
-
 ## License
 
 MIT (see `LICENSE`). The intraday data belong to their respective providers and are not redistributed here.
